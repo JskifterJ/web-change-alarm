@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sold-out alarm: rings when the page changes</title>
+<meta name="description" content="A loud alarm on your computer the moment a sold-out notice disappears. Not available yet: leave your email to hear when it is ready.">
+<style>
+:root{--bg:#fff;--fg:#17202a;--mut:#5b6672;--acc:#d62828;--card:#f4f6f8}
+@media(prefers-color-scheme:dark){:root{--bg:#10141a;--fg:#e8ecf0;--mut:#9aa6b2;--card:#1a2029}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:32px 16px}
+h1{font-size:2rem;line-height:1.2;margin:.2em 0}
+.note{background:var(--card);border-left:4px solid var(--acc);padding:12px 14px;border-radius:6px}
+form{display:grid;gap:10px;margin:20px 0}
+input,textarea,button{font:inherit;padding:10px;border-radius:6px;border:1px solid var(--mut);background:var(--bg);color:var(--fg)}
+button{background:var(--acc);color:#fff;border:0;font-weight:600;cursor:pointer}
+small,.mut{color:var(--mut)}
+</style></head><body><main>
+<p class="note"><strong>Not available yet.</strong> Nothing to buy today and no payment is taken. This page tests whether the idea is wanted.</p>
+<h1>Be first to the tickets. An alarm that rings when "sold out" disappears.</h1>
+<p>Ski passes, concerts, sneaker drops: tickets come back for a few minutes, then vanish. Give the alarm a web page and the text to watch. When that text disappears (or appears), it rings loudly on your computer and opens the page so you can buy first.</p>
+<ul><li>Watches any public page, every 30 seconds</li><li>Loud looping alarm, page opens automatically</li><li>Never buys or clicks for you</li><li>Runs on your Windows or Mac computer</li></ul>
+<p><strong>Planned price: CHF 9, one time.</strong> You pay nothing now.</p>
+<h2>Tell me when it is ready</h2>
+<form id="f" method="post" action="FORM_ENDPOINT_TODO">
+<input type="email" name="email" placeholder="Your email" required>
+<textarea name="watch" rows="3" placeholder="What would you watch? (e.g. a ski pass page, concert tickets)"></textarea>
+<button type="submit">Tell me when it is ready</button>
+<small>I only use your email to say when it is ready. No spam, no sharing.</small>
+</form>
+<p class="mut">Questions or ideas: reply to the email you get, or write in the box above.</p>
+</main></body></html>
