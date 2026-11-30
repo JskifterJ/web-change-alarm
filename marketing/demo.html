@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf-8><title>demo</title>
+<style>body{margin:0;font:28px system-ui;background:#0f172a;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh;text-align:center}
+.card{background:#fff;color:#111;padding:36px 56px;border-radius:14px;margin:24px;width:760px}
+.tag{font-size:22px;opacity:.7}.sold{color:#b91c1c;font-weight:700}.ok{color:#15803d;font-weight:700}
+body.alarm{animation:f .4s infinite}@keyframes f{50%{background:#dc2626}}
+#cap{position:fixed;bottom:40px;font-size:30px}</style>
+<div class="tag" id="t">Web Change Alarm</div>
+<div class="card"><div>Ski pass, Verbier, Saturday</div><div id="s" class="sold">SOLD OUT</div></div>
+<div id="cap">You watch a page. It watches for you.</div>
+<script>
+const c=document.getElementById('cap'),s=document.getElementById('s');
+setTimeout(()=>c.textContent='Refreshing by hand all day...',2500);
+setTimeout(()=>c.textContent='Or let the alarm watch the text "SOLD OUT"',5500);
+setTimeout(()=>{s.textContent='5 tickets available';s.className='ok';document.body.classList.add('alarm');c.textContent='ALARM! The text changed. Buy now.'},8500);
+setTimeout(()=>c.textContent='Web Change Alarm. CHF 9 planned. Not available yet.',12000);
+</script>

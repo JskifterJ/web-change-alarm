@@ -22,3 +22,6 @@ Prefer 1 genuine post per community over spamming. Reddit is worth trying first:
 - Set a real form endpoint in site/index.html (FORM_ENDPOINT_TODO), e.g. a free Formspree/Cloudflare form.
 - Add free cookieless analytics to count visits (e.g. Umami Cloud).
 - Enable GitHub Pages or Cloudflare Pages for /site.
+
+## Demo video (2026-11-30)
+`marketing/demo.mp4` (15 s, silent, 1280x720) is a screen recording of `marketing/demo.html`: sold-out text changes, alarm flashes. Add your own voice or a phone shot of the laptop alarm. It says the product is not available yet.
